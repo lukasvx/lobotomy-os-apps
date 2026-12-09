@@ -1,7 +1,7 @@
 identifier	name	developer	version	kind	sha256	url
-lobotomy-os.file-explorer	file-explorer	lobotomy-os	0.1.0	gui	d1b765032379bcd6c652414c92137dd03d057b0ee685e8b37dce7da949558dcf	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/file-explorer
-lobotomy-os.minesweeper	minesweeper	lobotomy-os	0.1.0	gui	78a7a8c558efe5aba45a268d48158b02509e3dd97cdcada136ebbee7702859cf	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/minesweeper
-lobotomy-os.pictures	pictures	lobotomy-os	0.1.0	gui	ecd33789024756cace9a936c2b6e2d96149dbe8d4f575dc1d15f4f53ea9e8beb	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/pictures
-lobotomy-os.terminal	terminal	lobotomy-os	0.1.0	gui	8136ea7f3a8d55362d352b12dd83f1d73808160353b7bd1f9cbbe100abd38ae6	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/terminal
-lobotomy-os.text-editor	text-editor	lobotomy-os	0.1.0	gui	06117b94149fab834d43b8fff7f90af2a2f48da4561a8505a9a920d188cb2ddd	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/text-editor
-lobotomy-os.web-browser	web-browser	lobotomy-os	0.1.0	gui	ebb528472b7df74c63bb79a9719c95a6c5befd727916e9fd816c0a00cb164b1b	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.1.0/web-browser
+lobotomy-os.file-explorer	file-explorer	lobotomy-os	0.2.0	gui	3c99c40e5208c725006d2a9f39c3198332a5e5f97fd5e31c26b611f6e801d1e4	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/file-explorer
+lobotomy-os.minesweeper	minesweeper	lobotomy-os	0.2.0	gui	455064cf069cd458c8661d40ab0e175ab666e49fcdb5136ac8673313e5e3a5b2	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/minesweeper
+lobotomy-os.pictures	pictures	lobotomy-os	0.2.0	gui	15515f4ee6852ccbe07140e851cfc667bbc97163ae88bbb266cf2379970b9404	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/pictures
+lobotomy-os.terminal	terminal	lobotomy-os	0.2.0	gui	b7bbfd697f036c9bd80dd9aabe4c2cc39bdbd6f09285be635c8def5d5b40d59d	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/terminal
+lobotomy-os.text-editor	text-editor	lobotomy-os	0.2.0	gui	c1a9508602e7431294fa3853431d226a281d3d78ac1943aa17d39adabca4c3cc	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/text-editor
+lobotomy-os.web-browser	web-browser	lobotomy-os	0.2.0	gui	aa089bd6bbf543548a3c4bd0220447d53d87122ebb59b6682a06870f3e8ddfd5	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/web-browser
