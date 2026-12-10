@@ -1,6 +1,6 @@
 identifier	name	developer	version	kind	sha256	url
 lobotomy-os.file-explorer	file-explorer	lobotomy-os	0.3.0	gui	3c5ab372716bb97b5d353e88599d41a4d791587e435a5ec8fbc8456161f24c98	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.3.0/file-explorer
-lobotomy-os.minesweeper	minesweeper	lobotomy-os	0.2.0	gui	2c5565c88552a5b4118a0d776958434a34b460685a5a4c9ceb6393cc69d9df9d	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/minesweeper
+lobotomy-os.minesweeper	minesweeper	lobotomy-os	0.3.0	gui	81af1ceb1283629f6933535489327e4f4d34a11ad6485673749de7016356621c	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.3.0/minesweeper
 lobotomy-os.pictures	pictures	lobotomy-os	0.2.0	gui	b16c115c9c0cc939d4ec4a19b713dd7ddf3f006131fa32713d8ec4e95b696135	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/pictures
 lobotomy-os.terminal	terminal	lobotomy-os	0.2.0	gui	855e5d273ebd7d8c724db75b26d7a850dc0f1cfa5c5d73bc6f9fa2d26cc6a040	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/terminal
 lobotomy-os.text-editor	text-editor	lobotomy-os	0.2.0	gui	f5d10b69a485458dcd262877d9a67fc262a5946f0a9913f46faa2f49b09d28ea	https://github.com/lukasvx/lobotomy-os-apps/releases/download/v0.2.0/text-editor
